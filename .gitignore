@@ -1,0 +1,46 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Compiled object / intermediate files
+*.o
+*.d
+*.obj
+*.su
+*.cyclo
+
+# Binaries / firmware images
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.lst
+
+# Archives / libraries
+*.a
+*.lib
+
+# Generated linker / dependency artifacts
+objects.list
+objects.mk
+sources.mk
+makefile
+
+# IDE / editor local state
+.metadata/
+RemoteSystemsTempFiles/
+*.launch.bak
+*.bak
+*.swp
+*~
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Archives not meant for the repo
+*.zip
+*.7z
+*.tar
+*.tar.gz
